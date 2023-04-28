@@ -13,14 +13,14 @@
 - crear bd y nombrarla swate
 
 ```
-    php artisan key:generate
-    npm install
-    npm run dev
-
     composer require spatie/laravel-permission
     php artisan optimize:clear
 
     php artisan migrate --seed
+
+    php artisan key:generate
+    npm install
+    npm run dev
 ``` 
 ## En caso de querer hacer push de una rama especifica
 ```
